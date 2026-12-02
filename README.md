@@ -4,7 +4,7 @@
 
 <h2 align="left">
   Привет Devs! 
-  <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" width="27px" alt="Waving hand">
+  <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" width="30px" alt="Waving hand">
 </h2>
 
 I'm Alex, Based in Russia. I build products focused on giving people happiness.
