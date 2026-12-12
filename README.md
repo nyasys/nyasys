@@ -7,11 +7,11 @@
   <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" width="30px" alt="Waving hand">
 </h2>
 
-I'm Alex, Based in Russia. I build products focused on giving people happiness.
+I’m NYA, a developer based in Russia. I spend most of my time working with game-cheats, reverse-engineering, and front-end development.
 
-Most of what I do revolves around building products that make people happy, creating fun experience and long lasting memories. Though this projects, I focus on turning ideas into reality, building things people genuinely enjoy, and creating fun online experiences that leave lasting memories though creativity, innovation, and execution.
+I mainly build cheats, develop tools, and experiment with different things to see how they work and what I can do with them. I enjoy digging into games, figuring out how things work behind the scenes, and turning random ideas into actual projects. Not everything I make has a purpose, sometimes I just build things for fun.
 
-Outside of business and development, I’m heavily involved in competitive gaming, especially CS2 & TF2 & Fortnite. I’m also passionate about software development, building tools that give players unfair advantage and helping others along they way.
+Outside of development, I'm also into competitive gaming, especially CS2, TF2.
 
 <h1 align="left">Languages & Software:</h1>
 
