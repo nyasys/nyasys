@@ -60,7 +60,7 @@ Outside of development, I'm also into competitive gaming, especially CS2, TF2.
   <a href="http://t.me/nyasys">
     <img src="https://img.shields.io/badge/Telegram-%232CA5E0.svg?logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://nya.udwtf.workers.dev/">
+  <a href="https://nya.nyasys.workers.dev/">
     <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=white" alt="PortFolio" />
   </a>
 </p>
