@@ -54,7 +54,7 @@ Outside of development, I'm also into competitive gaming, especially CS2, TF2.
 <p>
   
   <a href="https://nya.nyasys.workers.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=white" width="70" height="60" alt="PortFolio" />
+    <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=white" width="30" height="60" alt="PortFolio" />
   </a>
 </p>
 
