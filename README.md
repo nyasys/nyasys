@@ -52,14 +52,13 @@ Outside of development, I'm also into competitive gaming, especially CS2, TF2.
 <h3>Connect With Me:</h3>
 
 <p>
-  
-  <a href="https://nya.nyasys.workers.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=white" height="60" alt="PortFolio" />
+  <a href="https://nya.nyasys.workers.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=white" height="50" alt="PortFolio" />
   </a>
 </p>
-
 <div>
   <a href="https://buymeacoffee.com/nya.sys" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" /> <!-- If you looking at this code, pls buy me coffee me I am broke 😭 --!>
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" />
+    <!-- If you looking at this code, pls buy me coffee me I am broke 😭 -->
   </a>
 </div>
