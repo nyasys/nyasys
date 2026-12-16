@@ -33,6 +33,7 @@ Outside of development, I'm also into competitive gaming, especially CS2, TF2.
 <p align="left">
   <a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /></a>&nbsp;
   <a href="https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes: title="Visual-Studio 2022"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/visual-studio/default.svg" width="48" height="48" alt="Visual-Studio 2022" /></a>&nbsp;
+  <a href="https://blender.org" title="Blender"><img src="https://www.logo.wine/a/logo/Blender_(software)/Blender_(software)-Logo.wine.svg" width="48" height="48" alt="Blender" /></a>&nbsp;
   <a href="https://hex-rays.com/ida-pro" title="IDA Pro"><img src="https://www.google.com/s2/favicons?domain=hex-rays.com&sz=128" width="48" height="48" alt="IDA Pro" /></a>&nbsp;
   <a href="https://rea.tools/" title="REA"><img src="https://www.google.com/s2/favicons?domain=rea.tools&sz=128" width="48" height="48" alt="REA" /></a>&nbsp;
   <a href="https://x64dbg.com/" title="x64dbg"><img src="https://github.com/x64dbg/x64dbg/raw/development/src/bug_black.png" width="48" height="48" alt="x64dbg" /></a>&nbsp;
@@ -44,7 +45,6 @@ Outside of development, I'm also into competitive gaming, especially CS2, TF2.
   <a href="https://www.qemu.org//" title="Qemu VM"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/qemu/default.svg" width="46" height="46" alt="Qemu VM" /></a>&nbsp;
   <a href="https://www.virtualbox.org/" title="Virtual-Box VM"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/virtualbox/default.svg" width="46" height="46" alt="Virtual-Box VM" /></a>&nbsp;
   <a href="https://tigervnc.org/" title="TigerVNC"><img src="https://www.logo.wine/a/logo/TigerVNC/TigerVNC-Logo.wine.svg" width="48" height="48" alt="TigerVNC" /></a>&nbsp;
-  <a href="https://blender.org" title="Blender"><img src="https://www.logo.wine/a/logo/Blender_(software)/Blender_(software)-Logo.wine.svg" width="48" height="48" alt="Blender" /></a>&nbsp;
 </p>
 
 ---
