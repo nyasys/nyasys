@@ -7,7 +7,7 @@
   <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" width="30px" alt="Waving hand">
 </h2>
 
-I’m NYA, a developer based in Russia. I spend most of my time working with game-cheats, reverse-engineering, and anti-cheat research.
+I’m NYA, a developer based in Russia. I spend most of my time working with Game-Cheats, Reverse-Engineering, Anti-Cheat-Research, Frontend-Developer.
 
 I mainly build cheats, develop tools, and experiment with different things to see how they work and what I can do with them. I enjoy digging into games, figuring out how things work behind the scenes, and turning random ideas into actual projects. Not everything I make has a purpose, sometimes I just build things for fun.
 
